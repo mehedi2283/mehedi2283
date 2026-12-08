@@ -15,6 +15,7 @@
 
 <p align="left">
   <a href="https://mehedi-portfolio-aa.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0f2027?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="mailto:mehedihasan123456789.mh.mh@gmail.com"><img src="https://img.shields.io/badge/Email-203a43?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://github.com/mehedi2283?tab=repositories"><img src="https://img.shields.io/badge/Repositories-2c5364?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
