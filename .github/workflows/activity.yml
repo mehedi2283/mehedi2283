@@ -24,3 +24,10 @@ jobs:
         with:
           COMMIT_MSG: "Update recent activity"
           MAX_LINES: 5
+      - name: Strip emojis from the feed
+        run: |
+          git pull -q
+          perl -0pi -e 's{(<!--START_SECTION:activity-->.*?<!--END_SECTION:activity-->)}{ (my $s = $1) =~ s/^(\d+\. )[^\x00-\x7F]+\s*/$1/mg; $s }se' README.md
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git diff --quiet || { git commit -am "Strip emojis from recent activity" && git push; }
