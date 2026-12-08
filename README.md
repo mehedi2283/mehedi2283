@@ -28,12 +28,60 @@
 
 ### Featured projects
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**AG-SaaS**](https://github.com/mehedi2283/AG-SaaS) | B2B cold-outreach platform for exporters: imports buyers, writes an AI sequence per buyer, sends via email/LinkedIn and handles replies in one inbox | Python, Docker, Stripe, OpenAI |
-| [**ai-document-intelligence**](https://github.com/mehedi2283/ai-document-intelligence) | Extracts invoice fields from PDFs, scans and spreadsheets with OCR + LLM, validates them and makes them searchable (95% field accuracy) | FastAPI, Celery, Redis, PostgreSQL + pgvector, Tesseract |
-| [**ask-my-docs**](https://github.com/mehedi2283/ask-my-docs) | RAG API that answers questions from the Express.js docs with citations, and refuses what the docs don't cover | TypeScript, Express, Supabase pgvector, OpenAI |
-| [**API-monitoring-and-alert-system**](https://github.com/mehedi2283/API-monitoring-and-alert-system) | Checks API health on a schedule, detects anomalies and writes alerts with an LLM, with duplicate suppression and a live dashboard | Node.js, Express, SQLite, Gemini |
+<sub>Click a project to expand it.</sub>
+
+<details>
+<summary><b>AG-SaaS</b> · B2B cold-outreach platform for exporters</summary>
+<br>
+
+- Imports buyers from an Apollo CSV or Apollo search
+- An AI writes each buyer their own outreach sequence
+- Sends through Instantly (email) or HeyReach (LinkedIn) and answers replies from one inbox
+- **Stack:** Python, Docker, Stripe, OpenAI
+
+[View repo](https://github.com/mehedi2283/AG-SaaS)
+</details>
+
+<details>
+<summary><b>ai-document-intelligence</b> · Invoice extraction with OCR + LLM</summary>
+<br>
+
+- Reads invoices from PDFs, scans, images and spreadsheets; OCR for scanned pages
+- An LLM (Claude or OpenAI) extracts structured fields, then validation rules catch errors
+- Keyword and semantic search over everything through a REST API and web UI
+- **95.2%** of fields correct, **6/6** planted errors caught, 56 tests
+- **Stack:** FastAPI, Celery, Redis, PostgreSQL + pgvector, Tesseract, Next.js, Docker
+
+[View repo](https://github.com/mehedi2283/ai-document-intelligence)
+</details>
+
+<details>
+<summary><b>ask-my-docs</b> · RAG API over the Express.js docs</summary>
+<br>
+
+- Scrape, chunk, embed and store the docs, then answer from retrieved context only, with citations
+- Refuses questions the docs don't cover instead of guessing (11/11 eval cases passing)
+- **Stack:** TypeScript, Express, Supabase pgvector, OpenAI, zod
+
+[View repo](https://github.com/mehedi2283/ask-my-docs)
+</details>
+
+<details>
+<summary><b>API-monitoring-and-alert-system</b> · API health checks with AI-written alerts</summary>
+<br>
+
+- Checks APIs on a schedule and flags latency, errors, empty or invalid responses
+- An LLM writes readable alerts, with a template fallback so no alert is ever lost
+- Duplicate suppression and a live dashboard
+- **Stack:** Node.js, Express, SQLite, Gemini, Winston
+
+[View repo](https://github.com/mehedi2283/API-monitoring-and-alert-system)
+</details>
+
+### Recent activity
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
 
 ### GitHub stats
 
@@ -44,6 +92,13 @@
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=mehedi2283&theme=tokyonight&hide_border=true" />
+</div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-rainbow.svg" />
+    <img alt="3D contribution graph" src="profile-3d-contrib/profile-green-animate.svg" />
+  </picture>
 </div>
 
 <div align="center">
