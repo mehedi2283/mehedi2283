@@ -81,11 +81,11 @@
 ### Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#23](https://github.com/mehedi2283/AG-SaaS/pull/23) in [mehedi2283/AG-SaaS](https://github.com/mehedi2283/AG-SaaS)
-2. 💪 Opened PR [#23](https://github.com/mehedi2283/AG-SaaS/pull/23) in [mehedi2283/AG-SaaS](https://github.com/mehedi2283/AG-SaaS)
-3. 🎉 Merged PR [#22](https://github.com/mehedi2283/AG-SaaS/pull/22) in [mehedi2283/AG-SaaS](https://github.com/mehedi2283/AG-SaaS)
-4. 💪 Opened PR [#22](https://github.com/mehedi2283/AG-SaaS/pull/22) in [mehedi2283/AG-SaaS](https://github.com/mehedi2283/AG-SaaS)
-5. 🎉 Merged PR [#21](https://github.com/mehedi2283/AG-SaaS/pull/21) in [mehedi2283/AG-SaaS](https://github.com/mehedi2283/AG-SaaS)
+1. Merged PR [#23](https://github.com/mehedi2283/AG-SaaS/pull/23) in [mehedi2283/AG-SaaS](https://github.com/mehedi2283/AG-SaaS)
+2. Opened PR [#23](https://github.com/mehedi2283/AG-SaaS/pull/23) in [mehedi2283/AG-SaaS](https://github.com/mehedi2283/AG-SaaS)
+3. Merged PR [#22](https://github.com/mehedi2283/AG-SaaS/pull/22) in [mehedi2283/AG-SaaS](https://github.com/mehedi2283/AG-SaaS)
+4. Opened PR [#22](https://github.com/mehedi2283/AG-SaaS/pull/22) in [mehedi2283/AG-SaaS](https://github.com/mehedi2283/AG-SaaS)
+5. Merged PR [#21](https://github.com/mehedi2283/AG-SaaS/pull/21) in [mehedi2283/AG-SaaS](https://github.com/mehedi2283/AG-SaaS)
 <!--END_SECTION:activity-->
 
 ### GitHub stats
